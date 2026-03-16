@@ -1,0 +1,28 @@
+{
+  "name": "com.xavierarpa.usingsort",
+  "displayName": "Using Sort",
+  "version": "1.0.0",
+  "author": "Xavier Arpa",
+  "unity": "2020.3",
+  "documentation": "README.md",
+  "description": "Unity Editor tool for scanning, ordering, and applying consistent C# using directives across folders, with optional macro-prefix sorting.",
+  "keywords": [
+    "using",
+    "sort",
+    "editor",
+    "tool",
+    "csharp"
+  ],
+  "dependencies": {},
+  "samples": [],
+  "license": "MIT",
+  "category": "Tools",
+  "repository": {
+    "url": "https://github.com/xavierarpa/UsingSort.git",
+    "type": "git"
+  },
+  "bugs": {
+    "url": "https://github.com/xavierarpa/UsingSort/issues"
+  },
+  "homepage": "https://github.com/xavierarpa/UsingSort#readme"
+}
